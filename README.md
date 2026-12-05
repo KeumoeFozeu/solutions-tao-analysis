@@ -14,7 +14,7 @@ If you would like to point out a mistake, ask a question, offer suggestions, or 
 Feedback is welcome.
 
 ----
-\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon.
+\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon. Chapter 8 will be added next week (by Sunday 13).
 
 ** Version 1.2 is now uploaded with significant improvements and corrections.
 
