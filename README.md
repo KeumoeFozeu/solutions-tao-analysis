@@ -14,7 +14,7 @@ If you would like to point out a mistake, ask a question, offer suggestions, or 
 Feedback is welcome.
 
 ----
-\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon. Chapter 8 will be added next week (by Sunday 13).
+\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon. Change of plans: Chapter 8 solutions will be uploaded this week instead. I have enhanced and rewritten several parts of the document. Chapter 9 will be uploaded next week. Chapter 10 should be uploaded the week after that.
 
 ** Version 1.2 is now uploaded with significant improvements and corrections.
 
@@ -27,7 +27,7 @@ Tao, T. (2022). _Analysis I: Fourth Edition_. Texts and Readings in Mathematics,
 Agency & Springer. https://doi.org/10.1007/978-981-19-7261-4
 
 ### Copyright, Licensing & Disclaimer
-© Richy Keumoe Fozeu, 2026.
+© Keumoe Fozeu, 2026.
 
 The solutions contained herein are the original work of Richy Keumoe Fozeu. 
 This work is not affiliated with, endorsed by, or representative of Professor Terence Tao, the Hindustan Book Agency, or Springer.
