@@ -14,7 +14,8 @@ If you would like to point out a mistake, ask a question, offer suggestions, or 
 Feedback is welcome.
 
 ----
-\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon. Change of plans: Chapter 8 solutions will be uploaded this week instead. I have enhanced and rewritten several parts of the document. Chapter 9 will be uploaded next week. Chapter 10 should be uploaded the week after that.
+\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon. Change of plans: Chapter 8 solutions will be uploaded this week instead. I have enhanced and rewritten several parts of the document. You will see that the upcoming version, v2.0, is noticeably better.
+Also, Chapter 9 will be uploaded next week. Chapter 10 should be uploaded the week after that.
 
 ** Version 1.2 is now uploaded with significant improvements and corrections.
 
