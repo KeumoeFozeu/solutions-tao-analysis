@@ -27,9 +27,9 @@ Chapter 11 and the appendices will follow.
 Progress:
 
 | Metric | Count | Percentage |
-|---|---:|
+|---|---|---:|
 | Exercises in *Analysis I* | 340 | 100% |
-| Exercises solved in the latest version | 223 | 65.6%) |
+| Exercises solved in the latest version | 223 | 65.6% |
 | Exercises solved but unpublished | 69 | 20.3% |
 | Exercises solved in total | 292 | 85.9% |
 | Exercises remaining to be solved | 48 | 14.1% |
