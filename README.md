@@ -55,7 +55,7 @@ Progress:
 
 ## Feedback and Errata
 
-If you would like to point out a mistake, ask a question, offer a suggestion, or share an alternative approach, please open an [Issue]([./issues](https://github.com/KeumoeFozeu/solutions-tao-analysis/issues)) or write to the email address found in the PDF.
+If you would like to point out a mistake, ask a question, offer a suggestion, or share an alternative approach, please open an [Issue](https://github.com/KeumoeFozeu/solutions-tao-analysis/issues) or write to the email address found in the PDF.
 
 
 ## Textbook Reference
