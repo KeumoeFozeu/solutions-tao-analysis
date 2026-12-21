@@ -4,6 +4,8 @@
 
 This repository contains an independent solutions manual for *Analysis I* by Terence Tao (fourth edition, 2022). The current version contains solutions to all exercises in Chapters 1–8.
 
+<img src="https://github.com/KeumoeFozeu/solutions-tao-analysis/blob/main/Cover%20page%20v2.0.png" alt="Cover" width="250">
+
 ## Download
 
 [Download the Solutions Manual — Version 2.0 (PDF)](./solutions_tao_analysis_I_v2.0.pdf)
