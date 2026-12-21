@@ -2,25 +2,24 @@
 
 # Solutions to Tao's Analysis I
 
-This repository contains the solutions to _Analysis I_ by Terence Tao, up to Chapter 7.
+This repository contains the solutions to _Analysis I_ by Terence Tao, up to Chapter 8.
 This work is an independent study project.
 It is intended to be a supplemental resource for students working through the textbook.
 
 The solutions are typeset in LaTeX and compiled into a single PDF that follows the structure, style and notation of the textbook.
 The remaining chapters will be added soon*. _Analysis II_ may be covered in the future.
 
-In a work of this magnitude, errors may remain despite careful proofreading and revision**.
+In a work of this size, errors may remain despite careful proofreading and revision**.
 If you would like to point out a mistake, ask a question, offer suggestions, or share a reflection, please open an Issue or write to the email found in the PDF.
 Feedback is welcome.
 
 ----
-\* Chapters 8, 9, and 10 are now completed. The solutions of the last chapter will be completed soon. Change of plans: Chapter 8 solutions will be uploaded this week instead. I have enhanced and rewritten several parts of the document. You will see that the upcoming version, v2.0, is noticeably better.
-Also, Chapter 9 will be uploaded next week. Chapter 10 should be uploaded the week after that.
+\* Chapters 9 and 10 are now completed. The solutions of the last chapter will be completed soon.
 
-** Version 1.2 is now uploaded with significant improvements and corrections.
+** Version 2.0 is now uploaded with significant improvements and corrections.
 
 ### The Solutions Manual
-Version 1.2 (PDF): [`solutions_tao_analysis_I_1_–_7.pdf`](./solutions_tao_analysis_I_1_–_7.pdf) 
+Version 2.0 (PDF): [`solutions_tao_analysis_v2.0.pdf`](./solutions_tao_analysis_v2.0.pdf) 
 
 
 ### Referenced Work
